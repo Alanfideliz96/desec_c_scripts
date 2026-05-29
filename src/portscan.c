@@ -41,6 +41,7 @@ int main(int argc, char *argv[]){
 		}
 		else {
 			// para não ficar poluido não vou ficar colocando "porta fechada"
+			printf("Porta %d - Status [Fechada] \n", porta);
 			close(meusocket);
 			close(conecta);
 
